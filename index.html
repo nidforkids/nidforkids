@@ -59,16 +59,25 @@
     </div>
 
     <div class="hero-content">
-      <p class="eyebrow">專為孩子設計的跑步課程</p>
+      <style>
+        .hero-courses{display:flex;flex-wrap:wrap;gap:0.6rem;margin:0.4rem 0 1.6rem;}
+        .hero-courses a{display:inline-flex;align-items:center;gap:0.45rem;padding:0.42rem 0.95rem;border-radius:999px;background:rgba(255,255,255,0.13);border:1px solid rgba(255,255,255,0.24);color:#fff;font-weight:700;font-size:0.92rem;text-decoration:none;transition:background .15s;}
+        .hero-courses a:hover{background:rgba(255,255,255,0.24);}
+        .hero-courses .d{width:9px;height:9px;border-radius:3px;display:inline-block;}
+      </style>
+      <p class="eyebrow">從零開始，長成更勇敢的自己</p>
       <h1 class="hero-title">
-        <span class="title-cn">從零開始</span>
-        <span class="title-cn yellow">長成更勇敢的自己</span>
+        <span class="title-cn">專為孩子設計的</span>
+        <span class="title-cn yellow">跑步課程</span>
       </h1>
-      <p class="hero-sub">我們相信每個孩子都有自己的起點。<br>沒有誰該被同一套標準衡量。</p>
+      <div class="hero-courses">
+        <a href="#fitness"><span class="d" style="background:#2E8BD6"></span>幼兒跑步班</a>
+        <a href="#base"><span class="d" style="background:#F5C518"></span>基礎跑步班</a>
+        <a href="#train"><span class="d" style="background:#E8552D"></span>跑步訓練班</a>
+      </div>
       <div class="hero-actions">
         <a href="https://lin.ee/PbnzLWp" target="_blank" rel="noopener" class="btn btn-yellow">預約體驗・私訊小編</a>
-        <a href="#courses" class="btn btn-outline">看課程</a>
-        <a href="#schedule" class="btn btn-outline">看班次</a>
+        <a href="select.html" class="btn btn-outline">🧭 測測適合哪一班</a>
       </div>
     </div>
 
@@ -91,29 +100,45 @@
         <span class="yellow">跑進了孩子的世界。</span>
       </h2>
 
-      <div class="about-grid">
+      <div class="about-grid" style="grid-template-columns:1fr;max-width:48rem;">
         <div class="about-text">
           <p>NID Run Club 陪伴了許多大人在跑步中找回自己的節奏。而現在，我們把這份陪伴帶給更小的他們。</p>
           <p>NID KIDS 不是補習班，也不是訓練營——而是一個讓孩子在運動中認識自己、累積勇氣的地方。</p>
+          <p>很多家長帶孩子來，是想幫他調整跑姿——我們就是從這裡開始：先把姿勢與動作的底子打好，體能與自信自然會慢慢跟上。</p>
           <p class="about-emphasis">從「我可以試試看」到「我做到了！」<br>這段路，我們陪他們一起走。</p>
         </div>
+      </div>
+    </div>
+  </section>
 
-        <div class="values">
-          <div class="value-item">
-            <span class="value-num">01</span>
-            <h3>有溫度</h3>
-            <p>不只是上課，而是陪孩子一起成長</p>
-          </div>
-          <div class="value-item">
-            <span class="value-num">02</span>
-            <h3>不隨便</h3>
-            <p>每堂課都用專業與品質對待</p>
-          </div>
-          <div class="value-item">
-            <span class="value-num">03</span>
-            <h3>聆聽</h3>
-            <p>傾聽孩子與家長的聲音，持續變得更好</p>
-          </div>
+  <!-- ============= 我們的做法 OUR METHOD ============= -->
+  <section class="section" id="method" style="padding-top:0;">
+    <div class="container">
+      <style>
+        .mth-list{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;margin-top:1.5rem;}
+        @media(max-width:760px){.mth-list{grid-template-columns:1fr;}}
+        .mth-card{background:#FBFAF7;border:1px solid #ECE8E1;border-radius:14px;padding:1.5rem;border-top:4px solid #F5C518;}
+        .mth-card .ic{font-size:1.6rem;}
+        .mth-card h3{font-weight:900;font-size:1.15rem;margin:0.6rem 0 0.5rem;color:#141414;}
+        .mth-card p{color:#3A342C;line-height:1.85;font-size:0.95rem;margin:0;}
+      </style>
+      <p class="partners-label" style="color:#D9A800;">我們的做法 · OUR METHOD</p>
+      <p class="partners-intro" style="color:#3A342C;">跑步不只是跑——<br>我們在意的是孩子怎麼跑、有沒有在進步，以及能不能一直跑下去。</p>
+      <div class="mth-list">
+        <div class="mth-card" style="border-top-color:#2E8BD6;">
+          <span class="ic">🏃</span>
+          <h3>從跑姿開始</h3>
+          <p>很多孩子跑起來彆扭、跑沒幾步就喊累，問題常出在跑姿。我們把正確跑姿當成每一堂課的重點，從小幫孩子建立對的動作習慣。</p>
+        </div>
+        <div class="mth-card" style="border-top-color:#F5C518;">
+          <span class="ic">📊</span>
+          <h3>課前課後檢測</h3>
+          <p>每一期課程的前後都會做檢測，記錄孩子的跑姿與體能變化，讓你清楚看見他的進步，而不是只憑感覺。</p>
+        </div>
+        <div class="mth-card" style="border-top-color:#E8552D;">
+          <span class="ic">🔁</span>
+          <h3>隨時插班・一直上下去</h3>
+          <p>體能與跑姿都需要時間慢慢累積與修正，所以隨時插班都沒問題，課程也可以一期接一期持續上，陪孩子穩定成長。</p>
         </div>
       </div>
     </div>
@@ -134,82 +159,80 @@
 
       <p class="section-lead">不管孩子從哪個階段加入，<br>我們都有對應他的成長路線。</p>
 
-      <div class="path-arrows">
-        <span>打基礎</span>
-        <span class="arrow">→</span>
-        <span>養興趣</span>
-        <span class="arrow">→</span>
-        <span>練實力</span>
-      </div>
+<p style="text-align:center;margin:1.6rem 0 0;">
+        <a href="select.html" class="btn" style="display:inline-block;background:#141414;color:#fff;">🧭 不確定哪個適合？1 分鐘選班測驗 →</a>
+      </p>
 
-      <!-- Course list will be loaded from Sheets, with fallback static content -->
-      <div class="course-list" id="course-list">
-        <!-- 動態載入。以下是 fallback content，Sheets 未載入時顯示 -->
-
-        <article class="course-card">
-          <div class="course-card-img">
-            <img src="assets/hero-3.jpg" alt="幼兒跑步體適能班" loading="lazy">
-          </div>
-          <div class="course-card-body">
-            <div class="course-tag-row">
-              <span class="course-tag">4 — 6 歲</span>
-              <span class="course-pillar">打基礎</span>
+      <!-- 三種課程（一頁式・直接做在首頁） -->
+      <style>
+        .hpc-list{margin-top:1.8rem;display:flex;flex-direction:column;gap:1.6rem;}
+        .hpc-course{background:#fff;border:1px solid #ECE8E1;border-radius:16px;padding:1.6rem 1.7rem;box-shadow:0 6px 20px rgba(0,0,0,.04);}
+        .hpc-accent{height:5px;width:52px;border-radius:999px;margin-bottom:0.9rem;}
+        .hpc-name{font-family:'Noto Serif TC',serif;font-weight:900;font-size:1.5rem;color:#141414;margin:0;}
+        .hpc-age{display:inline-block;font-size:0.76rem;font-weight:800;color:#141414;background:#F2EFE9;border-radius:999px;padding:0.18rem 0.6rem;margin-left:0.4rem;vertical-align:middle;}
+        .hpc-tag{color:#6B5D50;font-weight:700;margin:0.3rem 0 0.7rem;}
+        .hpc-desc{color:#3A342C;line-height:1.85;font-size:0.96rem;margin:0 0 1.1rem;}
+        .hpc-cols{display:grid;grid-template-columns:1.1fr 1fr;gap:1.6rem;}
+        @media(max-width:720px){.hpc-cols{grid-template-columns:1fr;gap:1.2rem;}}
+        .hpc-who{list-style:none;padding:0;margin:0;}
+        .hpc-who li{display:flex;gap:0.5rem;align-items:flex-start;color:#3A342C;line-height:1.65;margin-bottom:0.45rem;font-size:0.93rem;}
+        .hpc-when{background:#FBFAF7;border:1px solid #ECE8E1;border-radius:12px;padding:1.1rem 1.2rem;}
+        .hpc-when-h{font-weight:800;font-size:0.88rem;color:#141414;margin:0 0 0.6rem;}
+        .hpc-slots{list-style:none;padding:0;margin:0 0 0.8rem;display:flex;flex-wrap:wrap;gap:0.45rem;}
+        .hpc-slots li{background:#fff;border:1px solid #E2DDD4;border-radius:8px;padding:0.35rem 0.6rem;font-weight:800;font-size:0.86rem;color:#141414;}
+        .hpc-price{color:#6B5D50;font-size:0.86rem;line-height:1.6;margin:0 0 0.9rem;}
+        .hpc-sub{display:block;font-size:0.83rem;color:#8C8477;margin-top:0.6rem;text-align:center;}
+        .hpc-sub a{color:#141414;font-weight:700;text-decoration:underline;}
+      </style>
+      <div class="hpc-list">
+        <div class="hpc-course" id="fitness">
+          <div class="hpc-accent" style="background:#2E8BD6;"></div>
+          <h3 class="hpc-name">幼兒跑步班<span class="hpc-age">4–6 歲</span></h3>
+          <p class="hpc-tag">用遊戲，讓孩子愛上動。</p>
+          <p class="hpc-desc">4–6 歲的運動啟蒙。用跑、跳、平衡與探索遊戲，建立孩子的基本動作能力與運動信心——這是未來所有運動的底子。</p>
+          <div class="hpc-cols">
+            <ul class="hpc-who"><li><span style="color:#2E8BD6;font-weight:900;">✓</span><span>還在發掘興趣、動作笨拙的小小孩</span></li><li><span style="color:#2E8BD6;font-weight:900;">✓</span><span>體力偏弱、容易跌倒的孩子</span></li><li><span style="color:#2E8BD6;font-weight:900;">✓</span><span>準備上小學，想培養團體規則感</span></li></ul>
+            <div class="hpc-when">
+              <p class="hpc-when-h">上課時段</p>
+              <ul class="hpc-slots"><li>週五 16:45</li><li>週六 09:00</li></ul>
+              <p class="hpc-price">整期 9 堂 NT$ 4,050（每堂 450）・台北田徑場</p>
+              <a href="https://lin.ee/PbnzLWp" target="_blank" rel="noopener" class="btn btn-yellow" style="margin:0;width:100%;text-align:center;">預約體驗・私訊小編</a>
+              <span class="hpc-sub">想插班？<a href="https://lin.ee/PbnzLWp" target="_blank" rel="noopener">私訊小編</a>即可。</span>
             </div>
-            <h3 class="course-name">幼兒跑步體適能班</h3>
-            <p class="course-tagline">用遊戲，讓孩子愛上動。</p>
-            <p class="course-desc">走、跑、跳、爬——這個階段不是學技術，是把身體用熟。讓孩子在玩之中，長出未來所有運動需要的底子。</p>
-            <ul class="course-features">
-              <li>體能基礎</li>
-              <li>協調發展</li>
-              <li>樂趣化學習</li>
-            </ul>
-            <a href="courses/kids-fitness.html" class="course-link">查看課程詳情 →</a>
           </div>
-        </article>
-
-        <article class="course-card">
-          <div class="course-card-img">
-            <img src="assets/hero-1.jpg" alt="兒童趣味跑步班" loading="lazy">
-          </div>
-          <div class="course-card-body">
-            <div class="course-tag-row">
-              <span class="course-tag">6 — 12 歲</span>
-              <span class="course-pillar">養興趣</span>
+        </div>
+        <div class="hpc-course" id="base">
+          <div class="hpc-accent" style="background:#D9A800;"></div>
+          <h3 class="hpc-name">基礎跑步班<span class="hpc-age">6–12 歲</span></h3>
+          <p class="hpc-tag">讓跑步，變成孩子想做的事。</p>
+          <p class="hpc-desc">建立孩子在跑步上的基礎跑姿概念與動作能力，用遊戲的方式帶孩子入門，適合體能較弱、對跑步較不熟悉或還沒喜歡上跑步的孩子。</p>
+          <div class="hpc-cols">
+            <ul class="hpc-who"><li><span style="color:#D9A800;font-weight:900;">✓</span><span>體能正常但不愛動的孩子</span></li><li><span style="color:#D9A800;font-weight:900;">✓</span><span>跑步沒自信、體育課表現中等</span></li><li><span style="color:#D9A800;font-weight:900;">✓</span><span>跑姿怪、跑沒幾步就喊累</span></li></ul>
+            <div class="hpc-when">
+              <p class="hpc-when-h">上課時段</p>
+              <ul class="hpc-slots"><li>週五 17:45</li><li>週五 18:45</li><li>週六 10:00</li></ul>
+              <p class="hpc-price">整期 9 堂 NT$ 4,050（每堂 450）・台北田徑場</p>
+              <a href="https://lin.ee/PbnzLWp" target="_blank" rel="noopener" class="btn btn-yellow" style="margin:0;width:100%;text-align:center;">預約體驗・私訊小編</a>
+              <span class="hpc-sub">想插班？<a href="https://lin.ee/PbnzLWp" target="_blank" rel="noopener">私訊小編</a>即可。</span>
             </div>
-            <h3 class="course-name">兒童趣味跑步班</h3>
-            <p class="course-tagline">讓跑步，變成孩子想做的事。</p>
-            <p class="course-desc">不是為了比賽，而是為了讓他真的喜歡上跑步。從正確姿勢開始，每堂課都有挑戰與成就感，孩子越跑越有自信。</p>
-            <ul class="course-features">
-              <li>體能提升</li>
-              <li>協調訓練</li>
-              <li>跑姿優化</li>
-              <li>樂趣化學習</li>
-            </ul>
-            <a href="courses/kids-running-fun.html" class="course-link">查看課程詳情 →</a>
           </div>
-        </article>
-
-        <article class="course-card">
-          <div class="course-card-img">
-            <img src="assets/hero-4.jpg" alt="兒童跑步訓練班" loading="lazy">
-          </div>
-          <div class="course-card-body">
-            <div class="course-tag-row">
-              <span class="course-tag">6 — 12 歲</span>
-              <span class="course-pillar">練實力</span>
+        </div>
+        <div class="hpc-course" id="train">
+          <div class="hpc-accent" style="background:#E8552D;"></div>
+          <h3 class="hpc-name">跑步訓練班<span class="hpc-age">6–12 歲</span></h3>
+          <p class="hpc-tag">為想跑得更好的孩子設計。</p>
+          <p class="hpc-desc">針對已有一定跑步基礎、有運動專項或想達成目標成績的孩子，循序漸進訓練跑姿、身體協調與專項體能。</p>
+          <div class="hpc-cols">
+            <ul class="hpc-who"><li><span style="color:#E8552D;font-weight:900;">✓</span><span>已喜歡跑步、想跑得更好</span></li><li><span style="color:#E8552D;font-weight:900;">✓</span><span>有校隊、田徑隊或路跑經驗</span></li><li><span style="color:#E8552D;font-weight:900;">✓</span><span>想突破自己的時間紀錄</span></li></ul>
+            <div class="hpc-when">
+              <p class="hpc-when-h">上課時段</p>
+              <ul class="hpc-slots"><li>週六 07:15・晨間</li><li>週六 16:00・午後</li></ul>
+              <p class="hpc-price">晨間 9 堂 4,050／午後 8 堂 3,600・台北田徑場</p>
+              <a href="https://lin.ee/PbnzLWp" target="_blank" rel="noopener" class="btn btn-yellow" style="margin:0;width:100%;text-align:center;">預約體驗・私訊小編</a>
+              <span class="hpc-sub">想插班？<a href="https://lin.ee/PbnzLWp" target="_blank" rel="noopener">私訊小編</a>即可。</span>
             </div>
-            <h3 class="course-name">兒童跑步訓練班</h3>
-            <p class="course-tagline">為想跑得更好的孩子設計。</p>
-            <p class="course-desc">有比賽目標、有突破渴望——這堂課陪他系統性訓練。專項體能、跑姿優化、配速練習，讓努力被看見。</p>
-            <ul class="course-features">
-              <li>專項訓練</li>
-              <li>體能強化</li>
-              <li>跑姿優化</li>
-              <li>賽事備戰</li>
-            </ul>
-            <a href="courses/kids-running-train.html" class="course-link">查看課程詳情 →</a>
           </div>
-        </article>
+        </div>
       </div>
     </div>
   </section>
@@ -232,119 +255,61 @@
       <!-- 期程資訊 -->
       <p class="schedule-period">
         <span class="period-badge">2026 冬季班</span>
-        <span class="period-text">台北田徑場 ｜ 12 月開課</span>
+        <span class="period-text">台北田徑場 ｜ 歡迎體驗・插班</span>
       </p>
 
-      <!-- 插班提醒：12 月前現有班次仍可插班 -->
-      <p class="schedule-note" style="margin:0.9rem 0 0;padding:0.7rem 1rem;background:rgba(245,197,24,0.12);border-left:3px solid #F5C518;border-radius:6px;color:#fff;font-size:0.92rem;line-height:1.7;">
-        想立即開始上課？目前 12 月前的現有班次仍可隨時插班，<a href="https://lin.ee/PbnzLWp" target="_blank" rel="noopener" style="color:#F5C518;font-weight:700;text-decoration:underline;">私訊小編</a>即可安排。
-      </p>
-
-      <!-- 班次卡片：按星期分（預設展開第一張） -->
-      <div class="course-tabs" id="course-tabs">
-
-        <!-- 卡片 2: 週五 -->
-        <div class="course-tab is-open" data-course="fri">
-          <button class="course-tab-head" type="button" aria-expanded="true">
-            <div class="course-tab-info">
-              <span class="course-tab-tag">Friday · 台北田徑場 · 9 堂 · 12/11 開課</span>
-              <h3 class="course-tab-name">週五班</h3>
-              <p class="course-tab-desc">整期 9 堂・NT$ 4,050</p>
-            </div>
-            <span class="course-tab-icon" aria-hidden="true">+</span>
-          </button>
-          <div class="course-tab-body">
-            <ul class="schedule-rows">
-              <li class="schedule-row">
-                <div class="sr-time">
-                  <span class="sr-day">週五</span>
-                  <span class="sr-hour">16:45</span>
-                </div>
-                <div class="sr-loc">週五北田幼兒跑步體適能班 1645</div>
-                <div class="sr-meta"><span class="sr-spots"></span></div>
-                <a class="sr-cta enroll-cta" href="https://www.surveycake.com/s/RLa8x" target="_blank" rel="noopener">點我報名</a>
-              </li>
-              <li class="schedule-row">
-                <div class="sr-time">
-                  <span class="sr-day">週五</span>
-                  <span class="sr-hour">17:45</span>
-                </div>
-                <div class="sr-loc">週五北田兒童趣味跑步班 1745</div>
-                <div class="sr-meta"><span class="sr-spots"></span></div>
-                <a class="sr-cta enroll-cta" href="https://www.surveycake.com/s/RLa8x" target="_blank" rel="noopener">點我報名</a>
-              </li>
-              <li class="schedule-row">
-                <div class="sr-time">
-                  <span class="sr-day">週五</span>
-                  <span class="sr-hour">18:45</span>
-                </div>
-                <div class="sr-loc">週五北田兒童趣味跑步班 1845</div>
-                <div class="sr-meta"><span class="sr-spots"></span></div>
-                <a class="sr-cta enroll-cta" href="https://www.surveycake.com/s/RLa8x" target="_blank" rel="noopener">點我報名</a>
-              </li>
-            </ul>
-            <div class="course-tab-price">
-              <span class="price-line">整期 9 堂 NT$ 4,050（一堂 NT$ 450）・12/11 開課</span>
-            </div>
-          </div>
+      <!-- 每週課表 -->
+      <style>
+        .ktt-wrap{margin:1.5rem 0 0;}
+        .ktt-legend{display:flex;flex-wrap:wrap;gap:0.6rem 1.25rem;margin-bottom:1rem;}
+        .ktt-legend span{display:inline-flex;align-items:center;gap:0.45rem;color:#fff;font-size:0.9rem;font-weight:600;}
+        .ktt-dot{width:12px;height:12px;border-radius:3px;display:inline-block;}
+        .ktt-table{width:100%;border-collapse:separate;border-spacing:0;background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 12px 34px rgba(0,0,0,.28);}
+        .ktt-table th,.ktt-table td{padding:0.8rem 0.5rem;text-align:center;border-bottom:1px solid #EFEDE8;}
+        .ktt-table thead th{background:#141414;color:#F5C518;font-size:0.95rem;font-weight:800;letter-spacing:0.03em;padding:0.95rem 0.5rem;}
+        .ktt-table tbody tr:last-child th,.ktt-table tbody tr:last-child td{border-bottom:none;}
+        .ktt-time{font-weight:800;color:#141414;font-size:0.95rem;background:#FBFAF7;white-space:nowrap;width:22%;}
+        .ktt-chip{display:inline-block;padding:0.38rem 0.6rem;border-radius:8px;font-weight:800;font-size:0.82rem;line-height:1.3;color:#141414;}
+        .ktt-empty{color:#D4CEC4;font-weight:700;}
+        .ktt-chip.youth{background:#D7ECFB;box-shadow:inset 3px 0 0 #2E8BD6;}
+        .ktt-chip.base{background:#FFF0B8;box-shadow:inset 3px 0 0 #F5C518;}
+        .ktt-chip.train{background:#FBDBD0;box-shadow:inset 3px 0 0 #E8552D;}
+        .ktt-prices{margin:1.25rem 0 0;color:#fff;font-size:0.92rem;line-height:1.95;}
+        .ktt-prices strong{color:#F5C518;}
+        .ktt-cta{margin:1.5rem 0 0;display:flex;flex-wrap:wrap;gap:0.8rem 1rem;align-items:center;}
+        .ktt-cta .btn{margin:0;}
+        .ktt-cta-sub{color:#EDE9E2;font-size:0.9rem;line-height:1.7;}
+        .ktt-cta-sub a{color:#F5C518;font-weight:700;text-decoration:underline;}
+        @media(max-width:520px){.ktt-table th,.ktt-table td{padding:0.6rem 0.3rem;}.ktt-chip{font-size:0.74rem;padding:0.32rem 0.42rem;}.ktt-time{font-size:0.85rem;}}
+      </style>
+      <div class="ktt-wrap">
+        <div class="ktt-legend">
+          <span><i class="ktt-dot" style="background:#2E8BD6"></i>幼兒跑步班（4–6 歲）</span>
+          <span><i class="ktt-dot" style="background:#F5C518"></i>基礎跑步班（6–12 歲）</span>
+          <span><i class="ktt-dot" style="background:#E8552D"></i>跑步訓練班（6–12 歲）</span>
         </div>
-
-        <!-- 卡片 3: 週六 -->
-        <div class="course-tab" data-course="sat">
-          <button class="course-tab-head" type="button" aria-expanded="false">
-            <div class="course-tab-info">
-              <span class="course-tab-tag">Saturday · 台北田徑場 · 上午 9 堂／下午 8 堂 · 12 月開課</span>
-              <h3 class="course-tab-name">週六班</h3>
-              <p class="course-tab-desc">上午場 9 堂 NT$ 4,050・下午場 8 堂 NT$ 3,600</p>
-            </div>
-            <span class="course-tab-icon" aria-hidden="true">+</span>
-          </button>
-          <div class="course-tab-body">
-            <ul class="schedule-rows">
-              <li class="schedule-row">
-                <div class="sr-time">
-                  <span class="sr-day">週六</span>
-                  <span class="sr-hour">07:15</span>
-                </div>
-                <div class="sr-loc">週六北田兒童跑步訓練班 0715</div>
-                <div class="sr-meta"><span class="sr-spots"></span></div>
-                <a class="sr-cta enroll-cta" href="https://www.surveycake.com/s/RLa8x" target="_blank" rel="noopener">點我報名</a>
-              </li>
-              <li class="schedule-row">
-                <div class="sr-time">
-                  <span class="sr-day">週六</span>
-                  <span class="sr-hour">09:00</span>
-                </div>
-                <div class="sr-loc">週六北田幼兒跑步體適能班 0900</div>
-                <div class="sr-meta"><span class="sr-spots"></span></div>
-                <a class="sr-cta enroll-cta" href="https://www.surveycake.com/s/RLa8x" target="_blank" rel="noopener">點我報名</a>
-              </li>
-              <li class="schedule-row">
-                <div class="sr-time">
-                  <span class="sr-day">週六</span>
-                  <span class="sr-hour">10:00</span>
-                </div>
-                <div class="sr-loc">週六北田兒童趣味跑步班 1000</div>
-                <div class="sr-meta"><span class="sr-spots"></span></div>
-                <a class="sr-cta enroll-cta" href="https://www.surveycake.com/s/RLa8x" target="_blank" rel="noopener">點我報名</a>
-              </li>
-              <li class="schedule-row">
-                <div class="sr-time">
-                  <span class="sr-day">週六</span>
-                  <span class="sr-hour">16:00</span>
-                </div>
-                <div class="sr-loc">週六北田兒童跑步訓練班 1600</div>
-                <div class="sr-meta"><span class="sr-spots"></span></div>
-                <a class="sr-cta enroll-cta" href="https://www.surveycake.com/s/RLa8x" target="_blank" rel="noopener">點我報名</a>
-              </li>
-            </ul>
-            <div class="course-tab-price">
-              <span class="price-line" style="display:block;">上午場（07:15・09:00・10:00）整期 9 堂 NT$ 4,050・12/5 開課</span>
-              <span class="price-line" style="display:block;margin-top:0.25rem;">下午場（16:00 訓練班）整期 8 堂 NT$ 3,600・12/12 開課</span>
-            </div>
-          </div>
+        <table class="ktt-table">
+          <thead><tr><th>時間</th><th>週五</th><th>週六</th></tr></thead>
+          <tbody>
+            <tr><th class="ktt-time">07:15</th><td><span class="ktt-empty">—</span></td><td><span class="ktt-chip train">跑步訓練班</span></td></tr>
+            <tr><th class="ktt-time">09:00</th><td><span class="ktt-empty">—</span></td><td><span class="ktt-chip youth">幼兒跑步班</span></td></tr>
+            <tr><th class="ktt-time">10:00</th><td><span class="ktt-empty">—</span></td><td><span class="ktt-chip base">基礎跑步班</span></td></tr>
+            <tr><th class="ktt-time">16:00</th><td><span class="ktt-empty">—</span></td><td><span class="ktt-chip train">跑步訓練班</span></td></tr>
+            <tr><th class="ktt-time">16:45</th><td><span class="ktt-chip youth">幼兒跑步班</span></td><td><span class="ktt-empty">—</span></td></tr>
+            <tr><th class="ktt-time">17:45</th><td><span class="ktt-chip base">基礎跑步班</span></td><td><span class="ktt-empty">—</span></td></tr>
+            <tr><th class="ktt-time">18:45</th><td><span class="ktt-chip base">基礎跑步班</span></td><td><span class="ktt-empty">—</span></td></tr>
+          </tbody>
+        </table>
+        <p class="ktt-prices">
+          <strong>週五班</strong>｜整期 9 堂 NT$ 4,050（12/11 開課）<br>
+          <strong>週六・上午場</strong>（07:15・09:00・10:00）｜整期 9 堂 NT$ 4,050（12/5 開課）<br>
+          <strong>週六・下午場</strong>（16:00 訓練班）｜整期 8 堂 NT$ 3,600（12/12 開課）<br>
+          每堂均 NT$ 450・全部班次都在台北田徑場
+        </p>
+        <div class="ktt-cta">
+          <a href="https://lin.ee/PbnzLWp" target="_blank" rel="noopener" class="btn btn-yellow">預約體驗・私訊小編</a>
+          <span class="ktt-cta-sub">體能與跑姿都需要時間慢慢累積與修正，所以隨時插班都沒問題、課程也能一直上下去。想插班，<a href="https://lin.ee/PbnzLWp" target="_blank" rel="noopener">私訊小編</a>即可。</span>
         </div>
-
       </div>
 
       <!-- 學員福利 (MEMBER PERKS) -->
@@ -387,8 +352,8 @@
       </div>
 
       <p class="schedule-footnote">
-        名額有限，建議及早報名。<br>
-        班次與名額相關問題，歡迎透過官方 LINE 詢問。
+        想先帶孩子體驗、或想插班目前班次，<br>
+        都歡迎透過官方 LINE 私訊小編，我們會協助安排。
       </p>
 
 
@@ -412,14 +377,14 @@
         <details class="faq-item">
           <summary>孩子完全沒有運動基礎，可以參加嗎？</summary>
           <div class="faq-answer">
-            <p>完全可以。我們的「幼兒跑步體適能」與「趣味跑步班」都是從零開始設計，第一堂課不會要求任何能力，重點是讓孩子先喜歡上動。</p>
+            <p>完全可以。我們的「幼兒跑步班」與「基礎跑步班」都是從零開始設計，第一堂課不會要求任何能力，重點是讓孩子先喜歡上動。</p>
           </div>
         </details>
 
         <details class="faq-item">
           <summary>孩子很怕生、會不會不敢上課？</summary>
           <div class="faq-answer">
-            <p>我們有教練專門關注新加入的孩子，前 2-3 堂課會花更多時間讓他融入團體。如果擔心，可以先預約免費體驗。</p>
+            <p>我們有教練專門關注新加入的孩子，前 2-3 堂課會花更多時間讓他融入團體。如果擔心，可以先預約體驗。</p>
           </div>
         </details>
 
@@ -427,10 +392,10 @@
           <summary>三種課程怎麼選？</summary>
           <div class="faq-answer">
             <p>簡單來說：<br>
-            <strong>幼兒跑步體適能（4-6 歲）</strong>｜打基礎，培養運動感<br>
-            <strong>趣味跑步班（6-12 歲）</strong>｜養興趣，建立習慣<br>
-            <strong>跑步訓練班（6-12 歲）</strong>｜練實力，有賽事目標<br>
-            不確定的話，建議從趣味跑步班開始，或直接私訊我們協助評估。</p>
+            <strong>幼兒跑步班（4-6 歲）</strong>｜打基礎，培養運動感<br>
+            <strong>基礎跑步班（6-12 歲）</strong>｜建立基礎跑姿與動作能力，用遊戲方式入門<br>
+            <strong>跑步訓練班（6-12 歲）</strong>｜已有基礎，想精進或挑戰目標成績<br>
+            不確定的話，建議從基礎跑步班開始，或直接私訊我們協助評估。</p>
           </div>
         </details>
 
@@ -465,8 +430,8 @@
           <summary>每堂課最多幾個孩子？</summary>
           <div class="faq-answer">
             <p>我們刻意把人數壓低,讓每個孩子都能被教練看見：<br>
-            <strong>幼兒跑步體適能班(4-6 歲)</strong>｜最多 6 人<br>
-            <strong>兒童趣味跑步班(6-12 歲)</strong>｜最多 10 人<br>
+            <strong>幼兒跑步班(4-6 歲)</strong>｜最多 6 人<br>
+            <strong>兒童基礎跑步班(6-12 歲)</strong>｜最多 10 人<br>
             <strong>兒童跑步訓練班(6-12 歲)</strong>｜最多 20 人(2 位教練協同帶班)<br>
             滿班後新名額需等下一期。</p>
           </div>
