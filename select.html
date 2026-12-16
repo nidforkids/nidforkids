@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="NID KIDS 選班測驗｜1 分鐘回答幾個問題，找出最適合孩子的跑步課程起點：幼兒跑步班、基礎跑步班或跑步訓練班。">
+  <title>選班測驗｜NID KIDS</title>
+  <link rel="icon" href="assets/favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <meta property="og:title" content="選班測驗｜NID KIDS">
+  <meta property="og:description" content="1 分鐘找出最適合孩子的跑步課程起點。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Noto+Serif+TC:wght@600;700;900&family=Bebas+Neue&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .qz-wrap{background:#141414;min-height:100vh;color:#fff;padding:6.5rem 0 4rem;}
+    .qz-card{max-width:620px;margin:0 auto;background:#1E1E1E;border:1px solid #2E2E2E;border-radius:18px;padding:2.2rem 1.8rem;}
+    .qz-eyebrow{color:#F5C518;letter-spacing:0.18em;font-size:0.75rem;font-weight:800;}
+    .qz-chip{display:inline-block;background:rgba(245,197,24,0.14);color:#F5C518;border-radius:999px;padding:0.35rem 0.9rem;font-size:0.82rem;font-weight:800;margin-bottom:1rem;}
+    .qz-h1{font-family:'Noto Serif TC',serif;font-weight:900;font-size:clamp(1.7rem,5vw,2.4rem);line-height:1.25;margin:0.3rem 0 0.8rem;}
+    .qz-h1 .y{color:#F5C518;}
+    .qz-lead{color:#CFC9BF;line-height:1.85;font-size:0.96rem;}
+    .qz-tags{display:flex;flex-wrap:wrap;gap:0.5rem;margin:1.2rem 0;}
+    .qz-tag{border-radius:999px;padding:0.35rem 0.8rem;font-size:0.82rem;font-weight:800;color:#141414;}
+    .qz-tag.y{background:#D7ECFB;box-shadow:inset 0 0 0 2px #2E8BD6;}
+    .qz-tag.b{background:#FFF0B8;box-shadow:inset 0 0 0 2px #F5C518;}
+    .qz-tag.t{background:#FBDBD0;box-shadow:inset 0 0 0 2px #E8552D;}
+    .qz-h2{font-family:'Noto Serif TC',serif;font-weight:900;font-size:1.35rem;margin:0.2rem 0 1.2rem;line-height:1.4;}
+    .qz-field{display:block;margin-bottom:1.1rem;font-weight:700;font-size:0.92rem;color:#EDE9E2;}
+    .qz-field select,.qz-field input{display:block;width:100%;margin-top:0.5rem;padding:0.8rem 0.9rem;border-radius:10px;border:1px solid #3A3A3A;background:#141414;color:#fff;font-size:1rem;font-family:inherit;}
+    .qz-note{color:#8C8477;font-size:0.82rem;line-height:1.6;margin:0.4rem 0 0;}
+    .qz-choices{display:flex;flex-direction:column;gap:0.6rem;margin-bottom:1.3rem;}
+    .qz-choice{text-align:left;padding:0.95rem 1.1rem;border-radius:12px;border:1px solid #3A3A3A;background:#141414;color:#EDE9E2;font-size:0.98rem;font-weight:600;cursor:pointer;transition:all .15s;font-family:inherit;}
+    .qz-choice:hover{border-color:#F5C518;}
+    .qz-choice.active{background:#F5C518;color:#141414;border-color:#F5C518;font-weight:800;}
+    .qz-bar{height:6px;background:#2E2E2E;border-radius:999px;overflow:hidden;margin-bottom:0.5rem;}
+    .qz-bar>div{height:100%;background:#F5C518;width:0;transition:width .3s;}
+    .qz-count{color:#8C8477;font-size:0.82rem;font-weight:700;margin-bottom:0.8rem;}
+    .qz-actions{display:flex;gap:0.7rem;margin-top:0.5rem;}
+    .qz-actions .btn{margin:0;flex:1;text-align:center;}
+    .qz-btn-ghost{background:transparent;color:#CFC9BF;border:1px solid #3A3A3A;}
+    .qz-result{background:#141414;border:1px solid #2E2E2E;border-left:4px solid #F5C518;border-radius:12px;padding:1.3rem 1.4rem;margin:1.1rem 0;}
+    .qz-result .lbl{color:#F5C518;font-size:0.78rem;font-weight:800;letter-spacing:0.12em;}
+    .qz-result h3{font-family:'Noto Serif TC',serif;font-weight:900;font-size:1.5rem;margin:0.3rem 0 0.5rem;}
+    .qz-alt{color:#CFC9BF;font-size:0.92rem;line-height:1.8;margin:1rem 0;}
+    .qz-alt b{color:#fff;}
+    .hidden{display:none;}
+    .qz-foot-link{display:block;text-align:center;margin-top:1.4rem;color:#8C8477;font-size:0.85rem;}
+    .qz-foot-link a{color:#F5C518;}
+  </style>
+</head>
+<body>
+  <nav class="nav">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo"><img src="assets/logo-nid-wordmark.png" alt="NID KIDS" class="nav-logo-img" loading="lazy"></a>
+      <div class="nav-links">
+        <a href="index.html#about">關於</a>
+        <a href="index.html#courses">課程</a>
+        <a href="index.html#schedule">班次</a>
+        <a href="index.html#faq">常見問題</a>
+        <a href="index.html#contact" class="nav-cta">聯絡我們</a>
+      </div>
+      <button class="nav-toggle" aria-label="menu"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+
+  <main class="qz-wrap">
+    <div class="container">
+
+      <!-- 歡迎 -->
+      <section class="qz-card" id="welcome">
+        <span class="qz-chip">🏃 1 分鐘選班測驗</span>
+        <h1 class="qz-h1">每個孩子，<br>都有自己的<span class="y">起跑線。</span></h1>
+        <p class="qz-lead">第一次接觸跑步？喜歡跑跳遊戲？還是已經想調整跑姿、挑戰速度？回答幾個簡單問題，找出最適合孩子的課程起點。</p>
+        <div class="qz-tags">
+          <span class="qz-tag y">幼兒跑步班</span>
+          <span class="qz-tag b">基礎跑步班</span>
+          <span class="qz-tag t">跑步訓練班</span>
+        </div>
+        <button class="btn btn-yellow" style="margin:0;" onclick="show('profile')">開始測驗 →</button>
+        <p class="qz-note">本測驗提供初步選班方向，不是體能測驗或正式分班評估。</p>
+      </section>
+
+      <!-- 基本資料 -->
+      <section class="qz-card hidden" id="profile">
+        <p class="qz-eyebrow">STEP 1 / 3 · 認識孩子</p>
+        <h2 class="qz-h2">先了解孩子的基本狀況 👋</h2>
+        <label class="qz-field">孩子年齡（必填）
+          <select id="age">
+            <option value="">請選擇年齡</option>
+            <option value="4">4 歲</option><option value="5">5 歲</option><option value="6">6 歲</option>
+            <option value="7">7 歲</option><option value="8">8 歲</option><option value="9">9 歲</option>
+            <option value="10">10 歲</option><option value="11">11 歲</option><option value="12">12 歲</option>
+          </select>
+        </label>
+        <label class="qz-field">孩子暱稱（選填）
+          <input id="nickname" maxlength="30" placeholder="例如：小跑者">
+        </label>
+        <p class="qz-note" id="ageNotice" style="color:#E8552D;"></p>
+        <div class="qz-actions">
+          <button class="btn qz-btn-ghost" onclick="show('welcome')">← 上一步</button>
+          <button class="btn btn-yellow" onclick="startQuiz()">下一步 →</button>
+        </div>
+      </section>
+
+      <!-- 測驗 -->
+      <section class="qz-card hidden" id="quiz">
+        <p class="qz-eyebrow">STEP 2 / 3 · 了解孩子</p>
+        <div class="qz-bar"><div id="bar"></div></div>
+        <div class="qz-count" id="qcount"></div>
+        <h2 class="qz-h2" id="question"></h2>
+        <div class="qz-choices" id="choices"></div>
+        <div class="qz-actions">
+          <button class="btn qz-btn-ghost" onclick="back()">← 上一步</button>
+          <button class="btn btn-yellow" id="next" onclick="nextQ()" disabled>下一題 →</button>
+        </div>
+      </section>
+
+      <!-- 結果 -->
+      <section class="qz-card hidden" id="results">
+        <p class="qz-eyebrow">STEP 3 / 3 · 你的推薦</p>
+        <h2 class="qz-h2">找到孩子的跑步起點！ 🎉</h2>
+        <p class="qz-lead" id="personal"></p>
+        <div class="qz-result">
+          <span class="lbl">最適合先體驗的班別</span>
+          <h3 id="best"></h3>
+          <p class="qz-lead" id="why"></p>
+          <div class="qz-tags" id="points"></div>
+        </div>
+        <p class="qz-alt"><b>也可以考慮</b>　<span id="second"></span><br><span id="secondWhy"></span></p>
+        <p class="qz-lead" style="color:#F5C518;">無論哪一班，調整跑姿都是我們的重點之一；每期課程前後也會做檢測，讓你清楚看見孩子的變化。</p>
+        <p class="qz-note" id="caution"></p>
+        <h3 class="qz-h2" style="font-size:1.1rem;margin-top:1.4rem;">想預約體驗，或請教練再評估？</h3>
+        <p class="qz-lead">把測驗結果私訊給我們，教練會依孩子的實際狀況給建議，也歡迎先預約一次體驗。</p>
+        <div class="qz-actions" style="flex-wrap:wrap;">
+          <a class="btn btn-yellow" style="margin:0;flex:1;min-width:180px;" href="https://lin.ee/PbnzLWp" target="_blank" rel="noopener">預約體驗・私訊小編</a>
+          <button class="btn qz-btn-ghost" style="flex:1;min-width:140px;" onclick="shareResult()">分享／複製結果</button>
+        </div>
+        <button class="btn qz-btn-ghost" style="width:100%;margin-top:0.7rem;" onclick="resetQuiz()">重新測驗</button>
+        <p class="qz-note" id="copyMsg" aria-live="polite" style="text-align:center;"></p>
+      </section>
+
+      <p class="qz-foot-link">想先看完整課程說明？<a href="index.html#courses">前往課程介紹 →</a></p>
+    </div>
+  </main>
+
+  <script src="script.js?v=20260914b"></script>
+  <script>
+    const questions=[
+      {q:'孩子平常參與運動的經驗如何？',o:[['new','較少規律運動，正在建立基礎'],['play','喜歡跑跳遊戲，有一些運動經驗'],['train','已有固定跑步或運動訓練經驗']]},
+      {q:'孩子最喜歡哪一類活動？',o:[['basic','跑、跳、平衡和闖關探索'],['fun','追逐、接力、團隊遊戲'],['skill','挑戰速度、距離或跑步技巧']]},
+      {q:'家長目前最希望孩子獲得什麼？',o:[['foundation','建立身體協調、平衡與基本動作能力'],['enjoy','建立正確跑姿、培養運動興趣與整體體能'],['performance','調整跑姿、加強跑步技巧、提升運動表現']]},
+      {q:'孩子面對跑步活動時，通常比較像哪一種？',o:[['explore','需要透過遊戲和引導慢慢熟悉'],['group','喜歡和其他孩子一起挑戰'],['goal','願意反覆練習，朝目標努力']]},
+      {q:'目前最想嘗試的上課方式？',o:[['discover','多元動作遊戲，逐步建立身體能力'],['mixed','跑姿技巧結合有趣的活動與挑戰'],['structured','有計畫地練習跑姿、技巧與體能']]}
+    ];
+    const names={fitness:'幼兒跑步班',base:'基礎跑步班',training:'跑步訓練班'};
+    const descriptions={
+      fitness:'用跑、跳、平衡與探索遊戲，建立基本動作能力與運動信心——這是未來所有運動的底子。',
+      base:'從正確跑姿與動作能力入門，用遊戲讓孩子慢慢愛上跑步，適合還在建立基礎的孩子。',
+      training:'針對已有基礎的孩子，循序漸進訓練跑姿、協調與專項體能，挑戰目標成績。'
+    };
+    const pts={fitness:['動作探索','平衡協調','遊戲體驗'],base:['正確跑姿','體能協調','建立興趣'],training:['跑姿精修','速度節奏','系統訓練']};
+    let idx=0, answers={};
+    function show(id){document.querySelectorAll('main section').forEach(e=>e.classList.add('hidden'));document.getElementById(id).classList.remove('hidden');window.scrollTo(0,0);}
+    function startQuiz(){const age=document.getElementById('age').value;if(!age){document.getElementById('ageNotice').textContent='請先選擇孩子的年齡。';return;}document.getElementById('ageNotice').textContent='';idx=0;render();show('quiz');}
+    function render(){const q=questions[idx];document.getElementById('bar').style.width=((idx+1)/questions.length*100)+'%';document.getElementById('qcount').textContent='問題 '+(idx+1)+' / '+questions.length;document.getElementById('question').textContent=q.q;const c=document.getElementById('choices');c.innerHTML='';q.o.forEach(([v,t])=>{const b=document.createElement('button');b.className='qz-choice'+(answers[idx]===v?' active':'');b.textContent=t;b.onclick=()=>{answers[idx]=v;render();};c.appendChild(b);});const n=document.getElementById('next');n.disabled=!answers[idx];n.textContent=idx===questions.length-1?'查看推薦結果 →':'下一題 →';}
+    function back(){if(idx===0)show('profile');else{idx--;render();}}
+    function nextQ(){if(!answers[idx])return;if(idx<questions.length-1){idx++;render();}else finish();}
+    function finish(){
+      const age=Number(document.getElementById('age').value);
+      const score={fitness:0,base:0,training:0};
+      const weights=[2,2,3,1,2];
+      const maps=[{new:'fitness',play:'base',train:'training'},{basic:'fitness',fun:'base',skill:'training'},{foundation:'fitness',enjoy:'base',performance:'training'},{explore:'fitness',group:'base',goal:'training'},{discover:'fitness',mixed:'base',structured:'training'}];
+      for(let i=0;i<questions.length;i++)score[maps[i][answers[i]]]+=weights[i];
+      let best,second,warning='';
+      if(age<=5){best='fitness';second='base';if(age===4)warning='幼兒班主要對象約 4.5–6 歲；若孩子尚未滿 4.5 歲，請先向教練確認是否適合參與。';}
+      else if(age===6){best=score.training>=8?'training':(score.base>score.fitness?'base':'fitness');second=best==='fitness'?'base':(best==='base'?'fitness':'base');if(best==='training')warning='6 歲孩子若想進入訓練班，建議先由教練確認動作基礎與參與意願。';}
+      else{best=score.training>=7?'training':'base';second=best==='training'?'base':'training';if(score.fitness>score.base&&score.fitness>score.training)warning='孩子目前可能更需要基礎動作引導；建議先與教練討論課程難度與適應方式。';}
+      const nickname=document.getElementById('nickname').value.trim();
+      document.getElementById('personal').textContent=(nickname?nickname+'，':'')+'根據孩子的年齡、運動經驗與學習目標，我們推薦：';
+      document.getElementById('best').textContent=names[best];
+      document.getElementById('why').textContent=descriptions[best];
+      document.getElementById('points').innerHTML=pts[best].map(x=>'<span class="qz-tag '+(best==='fitness'?'y':best==='base'?'b':'t')+'">'+x+'</span>').join('');
+      document.getElementById('second').innerHTML='<b>'+names[second]+'</b>';
+      document.getElementById('secondWhy').textContent=descriptions[second];
+      document.getElementById('caution').textContent=(warning?warning+' ':'')+'這是初步推薦，實際分班仍由教練依孩子的動作能力、意願與年齡範圍確認。';
+      window.quizResult={best,second,nickname,age};
+      show('results');
+    }
+    async function shareResult(){const r=window.quizResult;const txt='NID KIDS｜孩子的跑步起點測驗\n孩子：'+(r.nickname||'小跑者')+'（'+r.age+' 歲）\n推薦：'+names[r.best]+'\n第二推薦：'+names[r.second]+'\n'+descriptions[r.best];try{if(navigator.share){await navigator.share({title:'NID KIDS 測驗結果',text:txt});}else if(navigator.clipboard){await navigator.clipboard.writeText(txt);document.getElementById('copyMsg').textContent='測驗結果已複製！';}else{prompt('複製測驗結果：',txt);}}catch(e){if(e.name!=='AbortError')prompt('複製測驗結果：',txt);}}
+    function resetQuiz(){idx=0;answers={};document.getElementById('nickname').value='';document.getElementById('age').value='';show('welcome');}
+    if(new URLSearchParams(location.search).has('start'))document.addEventListener('DOMContentLoaded',()=>show('profile'));
+  </script>
+</body>
+</html>
