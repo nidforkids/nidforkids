@@ -166,10 +166,11 @@
       <!-- 三種課程（一頁式・直接做在首頁） -->
       <style>
         .hpc-list{margin-top:1.8rem;display:flex;flex-direction:column;gap:1.6rem;}
-        .hpc-course{background:#fff;border:1px solid #ECE8E1;border-radius:16px;padding:1.6rem 1.7rem;box-shadow:0 6px 20px rgba(0,0,0,.04);overflow:hidden;}
-        .hpc-photo{margin:-1.6rem -1.7rem 1.3rem;height:290px;overflow:hidden;}
-        .hpc-photo img{width:100%;height:100%;object-fit:cover;object-position:center 42%;display:block;}
-        @media(max-width:720px){.hpc-photo{height:240px;margin:-1.6rem -1.7rem 1.1rem;}}
+        .hpc-course{background:#fff;border:1px solid #ECE8E1;border-radius:16px;box-shadow:0 6px 20px rgba(0,0,0,.04);overflow:hidden;display:flex;align-items:stretch;}
+        .hpc-photo{flex:0 0 42%;position:relative;overflow:hidden;min-height:300px;}
+        .hpc-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;display:block;}
+        .hpc-body{flex:1;min-width:0;padding:1.6rem 1.7rem;}
+        @media(max-width:720px){.hpc-course{flex-direction:column;}.hpc-photo{flex:none;width:100%;min-height:0;height:auto;position:static;}.hpc-photo img{position:static;height:auto;}}
         .hpc-accent{height:5px;width:52px;border-radius:999px;margin-bottom:0.9rem;}
         .hpc-name{font-family:'Noto Serif TC',serif;font-weight:900;font-size:1.5rem;color:#141414;margin:0;}
         .hpc-age{display:inline-block;font-size:0.76rem;font-weight:800;color:#141414;background:#F2EFE9;border-radius:999px;padding:0.18rem 0.6rem;margin-left:0.4rem;vertical-align:middle;}
@@ -189,7 +190,8 @@
       </style>
       <div class="hpc-list">
         <div class="hpc-course" id="fitness">
-          <div class="hpc-photo"><img src="assets/course-fitness.jpg" alt="幼兒跑步班上課情形" loading="lazy" style="object-position:center 24%;"></div>
+          <div class="hpc-photo"><img src="assets/course-fitness.jpg" alt="幼兒跑步班上課情形" loading="lazy"></div>
+          <div class="hpc-body">
           <div class="hpc-accent" style="background:#2E8BD6;"></div>
           <h3 class="hpc-name">幼兒跑步班<span class="hpc-age">4–6 歲</span></h3>
           <p class="hpc-tag">用遊戲，讓孩子愛上動。</p>
@@ -204,9 +206,11 @@
               <span class="hpc-sub">想插班？<a href="https://lin.ee/PbnzLWp" target="_blank" rel="noopener">私訊小編</a>即可。</span>
             </div>
           </div>
+          </div>
         </div>
         <div class="hpc-course" id="base">
-          <div class="hpc-photo"><img src="assets/hero-2.jpg" alt="基礎跑步班上課情形" loading="lazy" style="object-position:center 46%;"></div>
+          <div class="hpc-photo"><img src="assets/hero-2.jpg" alt="基礎跑步班上課情形" loading="lazy"></div>
+          <div class="hpc-body">
           <div class="hpc-accent" style="background:#D9A800;"></div>
           <h3 class="hpc-name">基礎跑步班<span class="hpc-age">6–12 歲</span></h3>
           <p class="hpc-tag">讓跑步，變成孩子想做的事。</p>
@@ -221,9 +225,11 @@
               <span class="hpc-sub">想插班？<a href="https://lin.ee/PbnzLWp" target="_blank" rel="noopener">私訊小編</a>即可。</span>
             </div>
           </div>
+          </div>
         </div>
         <div class="hpc-course" id="train">
-          <div class="hpc-photo"><img src="assets/course-train.jpg" alt="跑步訓練班上課情形" loading="lazy" style="object-position:center 60%;"></div>
+          <div class="hpc-photo"><img src="assets/course-train.jpg" alt="跑步訓練班上課情形" loading="lazy"></div>
+          <div class="hpc-body">
           <div class="hpc-accent" style="background:#E8552D;"></div>
           <h3 class="hpc-name">跑步訓練班<span class="hpc-age">6–12 歲</span></h3>
           <p class="hpc-tag">為想跑得更好的孩子設計。</p>
@@ -237,6 +243,7 @@
               <a href="https://lin.ee/PbnzLWp" target="_blank" rel="noopener" class="btn btn-yellow" style="margin:0;width:100%;text-align:center;">預約體驗・私訊小編</a>
               <span class="hpc-sub">想插班？<a href="https://lin.ee/PbnzLWp" target="_blank" rel="noopener">私訊小編</a>即可。</span>
             </div>
+          </div>
           </div>
         </div>
       </div>
